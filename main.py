@@ -7,10 +7,11 @@ ENTRY = (
 )
 
 
-def main():
+def main() -> None:
+    """Write the one-line entry where the grader reads it."""
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(ENTRY)
+    with open("/output/entry.txt", "w", encoding="utf-8") as handle:
+        handle.write(ENTRY)
 
 
 if __name__ == "__main__":
