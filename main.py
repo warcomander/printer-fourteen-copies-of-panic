@@ -1,6 +1,10 @@
 import os
 
-ENTRY = "You pressed Print 14 times. I have 14 copies of your panic, one sheet of paper, and now we're both jammed."
+# The printer's defence: fourteen panic copies, one sheet of paper.
+ENTRY = (
+    "You pressed Print 14 times. I have 14 copies of your panic, "
+    "one sheet of paper, and now we're both jammed."
+)
 
 
 def main():
